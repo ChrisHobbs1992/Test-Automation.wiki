@@ -59,6 +59,8 @@ It's always beneficial to reinforce these basics too.
 Expanding your understanding of HTML and/or XPath would also be of use.
 
 After this, consider trying some of the resources in the Intermediate/Advanced training area (TBC - work in progress), or try learning more about Selenium!
+
+If you're a member of DHCW, then pop Chris Hobbs or one of the other members of the Automation Community of Practice a message and we can pass you more resources (Primarily in Video, Powerpoint or PDF formats) for Selenium training.
 ______________
 
 # Resource Lists
