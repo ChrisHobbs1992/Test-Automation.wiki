@@ -51,7 +51,9 @@ While working on your C# introduction, you may also wish to look at the followin
 1. _Collections_
 1. _While_
 _________________
-**What next?**
+
+# What next?
+
 Consider what projects you'd enjoy making to consolidate these skills. Check out the "Test your strength" section for some examples of how you might apply these skills.
 
 It's always beneficial to reinforce these basics too.
