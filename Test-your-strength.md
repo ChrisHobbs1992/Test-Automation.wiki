@@ -1,4 +1,4 @@
-# 1.Write a "Choose your own adventure" or similar text application 
+# Write a "Choose your own adventure" or similar text application 
 **Skills used:
 Strings, Variables, Visual Studio/IDE.**
 
@@ -32,7 +32,7 @@ if(answerToQuestion == yourName){Console.WriteLine("That is the correct name")}
 else {Console.WriteLine("That is not the correct name...");}
 ```
 _____________________________
-# 2. Create a calculator/arithmetic application: 
+# Create a calculator/arithmetic application: 
 **Skills used:
 Integers, Variables, Visual Studio/IDE.**
 ```
@@ -53,7 +53,7 @@ int result = first+second;
 return result;}
 ```
 _____________________________
-# 3. Write an NHSNumber Generator:
+# Write an NHSNumber Generator:
 **Skills used:
 Strings, integers, Variables, Visual Studio/IDE.**
 This will be a more complex test of your skills. Read the following page, which outlines the rules for an NHS Number's validity:
@@ -66,7 +66,7 @@ Try generating random valid NHS numbers, or a list of many NHS numbers.
 There are a lot of ways to do this - you could try taking a string input from the user & then splitting the string, parsing it as an integer and then calculating if the number supplied was valid or not!
 
 ________________________
-# 4. How about trying some Selenium?
+# How about trying some Selenium?
 
 If you're ready to start trialling out using C# with Selenium, then use a public site like google, or maybe try the following which has a neatly laid out set of web elements:
 https://testingexamples.github.io/
