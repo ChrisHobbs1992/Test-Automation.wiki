@@ -58,7 +58,7 @@ It's always beneficial to reinforce these basics too.
 
 Expanding your understanding of HTML and/or XPath would also be of use.
 
-After this, consider trying some of the resources in the Intermediate/Advanced training area (TBC - work in progress), or try [learning more about Selenium](/Testing/1.-Test-Automation/101.-Training/[Selenium]-Knowledge-Works-Training-Sept-2024)!
+After this, consider trying some of the resources in the Intermediate/Advanced training area (TBC - work in progress), or try learning more about Selenium!
 ______________
 
 # Resource Lists
