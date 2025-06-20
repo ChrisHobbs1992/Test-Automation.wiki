@@ -1,4 +1,4 @@
-# **Intro:**
+# **Intro**
 Programming & the c# language are large topics, which require time & concentration to develop. 
 
 It can sometimes be beneficial to not only complete a resource once, but multiple times in order to reinforce & re-evaluate that knowledge. While it can be really challenging, once things start to "click" then it becomes much easier to iterate on that knowledge. 
