@@ -52,7 +52,7 @@ While working on your C# introduction, you may also wish to look at the followin
 1. _While_
 _________________
 **What next?**
-Consider what projects you'd enjoy making to consolidate these skills. Check out the ["Test your strength"](/Testing/1.-Test-Automation/101.-Training/[Learn-C%2Dsharp]-Training-Resources/[TEST-YOUR-STRENGTH]-C%2DSharp-Coding-Challenges) section for some examples of how you might apply these skills.
+Consider what projects you'd enjoy making to consolidate these skills. Check out the "Test your strength" section for some examples of how you might apply these skills.
 
 It's always beneficial to reinforce these basics too.
 
