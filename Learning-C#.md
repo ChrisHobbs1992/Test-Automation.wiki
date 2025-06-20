@@ -8,7 +8,7 @@ It is absolutely key to not only read/observe courses, but to also get hands on 
 It's important to remember that many coders do not remember details of their coding language(s) themselves, but will often refer to additional resources - there's a reason many programmers joke that they're job is understanding what they need to google! 
 ________________
 
-#Measuring your skill
+# Measuring your skill
 
 The follow matrix has previously been used in WIS to measure skill level.
         
@@ -23,7 +23,7 @@ The follow matrix has previously been used in WIS to measure skill level.
 
 As a guideline the following suggestions are made for levels of understanding to begin learning Selenium:
 
-#Skill level: Working
+**Skill level: Working**
 
 1. [Visual Studio/IDEs]()
 1. [Writing a “hello world”/first C# program](https://www.w3schools.com/cs/cs_getstarted.php)
@@ -38,7 +38,7 @@ As a guideline the following suggestions are made for levels of understanding to
 1. [Classes](https://www.w3schools.com/cs/cs_classes.php)
 1. [Namespaces]()
 
-#Skill Level: Awareness
+**Skill Level: Awareness**
 
 1. **[For](https://www.w3schools.com/cs/cs_for_loop.php)**
 1. [Foreach]()
